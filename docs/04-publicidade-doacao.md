@@ -26,7 +26,7 @@
 
 **4.2.1** Usuários privados: após entrar no sistema, podem ver apenas as fotos de seus próprios anúncios.
 
-![Figura 35 - Anúncios publicados pelo usuário privado](Imagens/Figura34.bmp)
+![Figura 35 - Anúncios publicados pelo usuário privado](Imagens/Figura35.bmp)
 
 **4.2.2** Usuários representantes de órgãos públicos: após entrar no sistema, podem ver as fotos de todos os anúncios.
 
