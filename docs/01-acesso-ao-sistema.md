@@ -15,26 +15,26 @@
 
 ![Figura 1 - Tela inicial](Imagens/Figura01.bmp)
 
-**1.2** No menu, localizado no lado esquerdo da tela, você tem acesso aos espaços para ver as doações disponíveis (sem precisar entrar na sua conta), fazer seu anúncio, encontrar perguntas frequentes, contactar a Central de Atendimento e saber mais sobre o sistema.
+**1.2** No menu, localizado no lado esquerdo da tela, você tem acesso aos espaços para ver os anúncios de doações disponíveis, fazer seu anúncio, encontrar perguntas frequentes, contactar a Central de Atendimento e saber mais sobre o sistema.
 
 ![Figura 2 - Tela inicial - menu lateral](Imagens/Figura02.bmp)
 
-**1.2.1** No menu "Anúncios", qualquer pessoa pode consultar os anúncios sem precisar entrar no sistema, mas a visualização das fotos, porém, depende do perfil de acesso:
+**1.2.1** Em "Anúncios", qualquer pessoa pode consultar os bens móveis e serviços disponíveis sem precisar entrar no sistema. A visualização das fotos, porém, não podem ser vistas sem que o usuário entre no sistema. A visualização também depende do perfil de acesso:
 
 * Usuários de órgãos públicos: podem ver as fotos de todos os anúncios após entrar no sistema.
 * Usuários privados: mesmo após entrar no sistema, só podem ver as fotos de seus próprios anúncios.
 
 ![Figura 3 - Tela de anúncios](Imagens/Figura03.bmp)
 
-**1.2.2** Para iniciar o processo de doação pelo menu "Quero Doar", é necessário entrar no sistema.
+**1.2.2** Para iniciar o processo de doação, clique em "Quero Doar". Para esse processo é necessário entrar no sistema.
 
 ![Figura 4 - Tela de login](Imagens/Figura04.bmp)
 
-**1.2.3** No menu "Perguntas", estão disponíveis as principais perguntas e respostas, divididas de acordo com o perfil do usuário (doador ou donatário).
+**1.2.3** No menu "Perguntas", estão disponíveis as principais perguntas e respostas sobre o CirculaGov, divididas de acordo com o perfil do usuário (doador ou donatário).
 
 ![Figura 5 - Tela de perguntas frequentes](Imagens/Figura05.bmp)
 
-**1.2.4** No menu "Fale conosco", você encontra os canais de atendimento do sistema CirculaGov.
+**1.2.4** No menu "Fale conosco", você encontra os canais de atendimento da Secretaria de Gestão e Inovação, responsável pelo sistema CirculaGov.
 
 ![Figura 6 - Tela Fale conosco](Imagens/Figura06.bmp)
 
