@@ -13,7 +13,7 @@
 
 # Manual CirculaGov
 
-Utilize o sistema [CirculaGov](circulagov.sistema.gov.br) para realizar e acompanhar processos de doação e recepção de bens e serviços junto a órgãos e entidades públicos. Este manual apresenta as principais funcionalidades da plataforma para orientar doadores (pessoas físicas e jurídicas) e donatários em cada etapa do fluxo.
+Utilize o sistema [CirculaGov](circulagov.sistema.gov.br) para realizar e acompanhar processos de doação e recepção de bens e serviços junto a órgãos e entidades públicos. Este manual apresenta as principais funcionalidades da plataforma para orientar doadores (pessoas físicas e jurídicas) e donatários que sejam órgãos e entidades públicas do governo federal em cada etapa do fluxo.
 
 ---
 
