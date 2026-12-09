@@ -11,20 +11,18 @@
 
 # 2 - Doador Pessoa Física ou Jurídica
 
-**2.1** Clique em "Entrar" para acessar o sistema [CirculaGoc](circulagov.sistema.gov.br) em: circulagov.sistema.gov.br  .
+**2.1** Clique em "Entrar" para acessar o sistema. Em seguida, clique em "Sou um usuário privado".
 
 ![Figura 7 - Área de login](Imagens/Figura07N.bmp)
 
-**3.2** Em seguida, clique em "Sou um usuário privado" e em "Entrar com gov.br". Informe seu CPF e sua senha da conta gov.br.
-
-![Figura 8 - Área de login Gov.br](Imagens/Figura08.bmp)
-
-**3.3** Após entrar no sistema, você terá acesso à tela inicial. No canto superior direito da tela, você encontra o menu com as funcionalidades disponíveis para seu perfil.
+**3.2**  Clique em "Entrar com gov.br". Informe seu CPF e sua senha da conta gov.br.
 
 !!! warning "Importante"
     **Importante!** O acesso ao sistema é sempre feito com o CPF. No caso de pessoa jurídica, utilize o CPF do sócio responsável pelo processo de doação.
 
-![Figura 9 - Página Inicial após login](Imagens/Figura09N.bmp)
+![Figura 8 - Área de login Gov.br](Imagens/Figura08.bmp)
+
+**3.3** Após entrar no sistema, você terá acesso à tela inicial. No canto superior direito da tela, você encontra o menu com as funcionalidades disponíveis para seu perfil.
 
 Opções do menu:
 
@@ -33,13 +31,13 @@ Opções do menu:
 * Autorizar Doação: permite autorizar a doação para quem manifestou interesse.
 * Mensagens: permite consultar as informações sobre o processo de doação, como notificações e alertas do sistema.
 
+![Figura 9 - Página Inicial após login](Imagens/Figura09N.bmp)
+
 **3.4** Para iniciar o processo de doação, clique em "Quero Doar".
 
 ![Figura 10 - Página inicial após login](Imagens/Figura10N.bmp)
 
-**3.5** Preencha os dados de identificação e localização do doador.
-
-Concluída essa etapa, clique em "Próximo".
+**3.5** Preencha os dados de identificação e localização do doador. Depois de concluir essa etapa, clique em "Próximo".
 
 ![Figura 11 - Guia de identificação Doador](Imagens/Figura11N.bmp)
 
@@ -47,24 +45,24 @@ Concluída essa etapa, clique em "Próximo".
 
 ![Figura 12 - Guia de identificação Doador](Imagens/Figura12.bmp)
 
-**3.7** Preencha os dados da doação. Especifique o bem ou serviço a ser doado e informe seu tipo e sua categoria.
+**3.7** Preencha os dados da doação. Especifique o bem móvel ou serviço a ser doado e informe seu tipo e sua categoria.
 
 ![Figura 13 - Guia Doação](Imagens/Figura13.bmp)
 
-**3.8** Ainda na guia "Doação", informe o valor de mercado do bem ou serviço, a data-limite para a manifestação de interesse e os dados de contato do responsável pela doação. Informe também se a doação tem ônus ou encargos e se é destinada a algum órgão ou entidade específica.
+**3.8** Ainda na aba "Doação", informe o valor de mercado do bem ou serviço, a data-limite para a manifestação de interesse e os dados de contato do responsável pela doação. Informe também se a doação tem ônus ou encargos e se é destinada a algum órgão ou entidade específica.
 
 ![Figura 14 - Guia Doação](Imagens/Figura14.bmp)
 
-**Prazos mínimos para a manifestação de interesse**
+Os prazos mínimos para a manifestação de interesse são os seguintes:
 
-| Ônus ou Encargos | Donatários Específicos | Prazo Mínimo |
+| Possui ônus ou Encargos | Possui donatários Específicos | Prazo Mínimo |
 | :--- | :--- | :--- |
 | Não | Sim | 2 dias úteis |
 | Não | Não | 8 dias úteis |
 | Sim | Sim | 8 dias úteis |
 | Sim | Não | 8 dias úteis |
 
-**3.9** Se a doação se destinar a um donatário específico, indique na guia "Donatário" o órgão ou a entidade que deverá receber a doação. Nessa guia, você também pode deixar uma mensagem para o donatário.
+**3.9** Se a doação se destinar a um donatário específico, uma nova aba ficará disponível: "Donatário". Indique o órgão ou a entidade que deverá receber a doação. Nessa aba, você também pode deixar uma mensagem para o donatário.
 
 Se não houver um donatário específico, o sistema seguirá diretamente para a guia "Fotos e Anexos".
 
@@ -79,11 +77,11 @@ Se não houver um donatário específico, o sistema seguirá diretamente para a 
 
 ![Figura 17 - Guia Fotos e Anexos](Imagens/Figura17.bmp)
 
-**3.11** Após o preenchimento das guias, o sistema apresentará um resumo das informações. Confira os dados. Se precisar corrigir ou alterar alguma informação, clique em "Voltar".
+**3.11** Após o preencher todas as informações solicitadas nas abas, o sistema apresentará um resumo das informações. Confira os dados. Se precisar corrigir ou alterar alguma informação, clique em "Voltar".
 
 ![Figura 18 - Guia Resumo da Doação](Imagens/Figura18.bmp)
 
-**3.12** Após conferir os dados, marque as declarações exigidas e clique em "Enviar para autorização de publicação".
+**3.12** Se os dados estiverem todos corretos, marque as declarações exigidas e clique em "Enviar para autorização de publicação".
 
 ![Figura 19 - Tela de envio para autorização da publicação](Imagens/Figura19N.bmp)
 
