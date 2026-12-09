@@ -9,17 +9,17 @@
  </button>
 </div>
 
-# 9 - Excluir um anúncio
+# 8 - Excluir um anúncio
 
-**9.1** O doador pode excluir seus anúncios a qualquer momento, desde que ainda não tenham sido publicados.
+**8.1** O doador pode excluir seus anúncios a qualquer momento, desde que ainda não tenham sido publicados.
 
 ![Figura 56 - Tela de anúncio](Imagens/Figura56N.bmp)
 
-**9.2** Antes de excluir o anúncio, o sistema solicitará a confirmação por meio da mensagem "Confirma a exclusão do Anúncio?".
+**8.2** Antes de excluir o anúncio, o sistema solicitará a confirmação por meio da mensagem "Confirma a exclusão do Anúncio?".
 
 ![Figura 57 - Confirmação da exclusão](Imagens/Figura57.bmp)
 
-**9.3** Após a confirmação, o sistema exibirá a mensagem "Exclusão realizada com sucesso" e o anúncio ficará na situação "Excluído pelo Doador".
+**8.3** Após a confirmação, o sistema exibirá a mensagem "Exclusão realizada com sucesso" e o anúncio ficará na situação "Excluído pelo Doador".
 
 ![Figura 58 - Item com status “Excluído pelo Doador”](Imagens/Figura58.bmp)
 
