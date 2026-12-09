@@ -11,11 +11,11 @@
 
 # APRESENTAÇÃO
 
-O CirculaGov é o sistema oficial do governo federal para promover a circularidade de bens públicos. Criado para substituir o Doações.gov.br, o sistema busca ampliar o aproveitamento dos bens públicos, reduzir o desperdício e os custos de armazenamento e dar mais transparência à gestão do patrimônio público.
+O CirculaGov é o sistema oficial do governo federal para promover a circularidade de bens móveis e a doação de serviços. O uso do sistema objetiva aumentar o aproveitamento de bens móveis, reduzir o desperdício e os custos de armazenamento e dar mais transparência à gestão do patrimônio público.
 
-Além de facilitar o reaproveitamento e a transferência de bens entre órgãos e entidades públicos da União, dos estados e dos municípios, o CirculaGov permite que pessoas físicas e jurídicas doem bens e serviços a órgãos públicos. Assim converte artigos ociosos em instrumentos de desenvolvimento social e inclusão produtiva.
+Além de facilitar o reaproveitamento e a transferência de bens entre órgãos e entidades públicos da União, dos estados e dos municípios, o CirculaGov permite que pessoas físicas e jurídicas doem bens e serviços a órgãos públicos. Assim se convertem artigos ociosos em instrumentos de desenvolvimento social e inclusão produtiva.
 
-As organizações da sociedade civil (OSCs) também podem receber bens públicos, como móveis, equipamentos de informática e veículos, importantes para seus projetos de interesse público em todo o Brasil. Assim, áreas como assistência social, educação e cultura podem ser beneficiadas.
+As organizações da sociedade civil (OSCs) também podem receber bens públicos móveis, como mobiliário, equipamentos de informática e veículos, importantes para seus projetos de interesse público em todo o Brasil. Assim, áreas como assistência social, educação e cultura podem ser beneficiadas.
 
 As cooperativas e associações de catadores de materiais recicláveis também podem receber bens públicos. Essa iniciativa contribui para a geração de trabalho e renda e para a destinação ambientalmente adequada dos resíduos sólidos.
 
@@ -24,7 +24,7 @@ Trata-se de uma plataforma intuitiva e que garante a publicidade do trâmite de 
 Neste manual, apresentamos as principais funcionalidades do sistema para orientar os usuários nas etapas do processo de doação.
 
 !!! note "Nota"
-    **Nota:** Os procedimentos apresentados neste manual foram realizados no ambiente de homologação (ambiente de testes) do CirculaGov e não correspondem a doações reais.
+    Os procedimentos apresentados neste manual foram realizados no ambiente de homologação (ambiente de testes) do CirculaGov e não correspondem a doações reais.
 
 <br>
 <div style="text-align: right; margin: 10px 0;">
