@@ -9,9 +9,9 @@
  </button>
 </div>
 
-# 3 - Doador Pessoa Física ou Jurídica
+# 2 - Doador Pessoa Física ou Jurídica
 
-**3.1** Clique em "Entrar" para acessar o sistema circulagov.sistema.gov.br.
+**2.1** Clique em "Entrar" para acessar o sistema [CirculaGoc](circulagov.sistema.gov.br) em: circulagov.sistema.gov.br  .
 
 ![Figura 7 - Área de login](Imagens/Figura07N.bmp)
 
