@@ -11,18 +11,18 @@
 
 # 2 - Doador Pessoa Física ou Jurídica
 
-**2.1** Clique em "Entrar" para acessar o sistema. Em seguida, clique em "Sou um usuário privado".
+**2.1** Clique em "Entrar" para acessar o sistema. Em seguida, clique em "Sou um usuário privado". Clique em "Entrar com gov.br".
 
 ![Figura 7 - Área de login](Imagens/Figura07N.bmp)
 
-**3.2**  Clique em "Entrar com gov.br". Informe seu CPF e sua senha da conta gov.br.
+**2.2** Informe seu CPF e sua senha da conta gov.br.
 
 !!! warning "Importante"
     **Importante!** O acesso ao sistema é sempre feito com o CPF. No caso de pessoa jurídica, utilize o CPF do sócio responsável pelo processo de doação.
 
 ![Figura 8 - Área de login Gov.br](Imagens/Figura08.bmp)
 
-**3.3** Após entrar no sistema, você terá acesso à tela inicial. No canto superior direito da tela, você encontra o menu com as funcionalidades disponíveis para seu perfil.
+**2.3** Após entrar no sistema, você terá acesso à tela inicial. No canto superior direito da tela, você encontra o menu com as funcionalidades disponíveis para seu perfil.
 
 Opções do menu:
 
@@ -33,19 +33,19 @@ Opções do menu:
 
 ![Figura 9 - Página Inicial após login](Imagens/Figura09N.bmp)
 
-**3.4** Para iniciar o processo de doação, clique em "Quero Doar".
+**2.4** Para iniciar o processo de doação, clique em "Quero Doar".
 
 ![Figura 10 - Página inicial após login](Imagens/Figura10N.bmp)
 
-**3.5** Preencha os dados de identificação e localização do doador. Depois de concluir essa etapa, clique em "Próximo".
+**2.5** Preencha os dados de identificação e localização do doador. Depois de concluir essa etapa, clique em "Próximo".
 
 ![Figura 11 - Guia de identificação Doador](Imagens/Figura11N.bmp)
 
-**3.6** Informe o tipo de doador: pessoa física (PF) ou pessoa jurídica (PJ). Informe CPF ou CNPJ.
+**2.6** Informe o tipo de doador: pessoa física (PF) ou pessoa jurídica (PJ). Informe CPF ou CNPJ.
 
 ![Figura 12 - Guia de identificação Doador](Imagens/Figura12.bmp)
 
-**3.7** Preencha os dados da doação. Especifique o bem móvel ou serviço a ser doado e informe seu tipo e sua categoria.
+**2.7** Preencha os dados da doação. Especifique o bem móvel ou serviço a ser doado e informe seu tipo e sua categoria.
 
 ![Figura 13 - Guia Doação](Imagens/Figura13.bmp)
 
