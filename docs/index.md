@@ -25,7 +25,7 @@ Você pode acessar as etapas específicas que quer consultar ou ver o manual com
   * [Apresentação](00-introducao.md)
   * [1. Acesso ao sistema](01-acesso-ao-sistema.md)
   * [2. Doador pessoa física ou jurídica](02-doador-pf-pj.md)
-  * [3. Autorizar a publicação (donatário específico ou seges)](03-autorizar-publicacao.md)
+  * [3. Autorizar a publicação (donatário específico ou Seges)](03-autorizar-publicacao.md)
   * [4. Publicidade de uma doação](04-publicidade-doacao.md)
   * [5. Manifestação de interesse em um anúncio](05-manifestacao-interesse.md)
   * [6. Autorizar doação (doador)](06-autorizar-doacao.md)
