@@ -43,19 +43,18 @@ Se houver mais de um interessado, o doador poderá escolher quem vai receber a d
 
 ![Figura 46 - Justificar a doação por não seguir a ordem de classificação dos interessados](Imagens/Figura46.bmp)
 
-**6.6** O sistema controla o saldo de bens disponíveis para doação e emite alertas para que o doador não ultrapasse a quantidade anunciada.
+**6.7** O sistema controla o saldo de bens disponíveis para doação e emite alertas para que o doador não ultrapasse a quantidade anunciada.
 
-![Figura 46 - Alerta sobre a quantidade a ser doada](Imagens/Figura46N.bmp)
+!!! warning "Importante"
+    O doador não é obrigado a dividir a doação entre os interessados.
 
-**6.8** O doador não é obrigado a dividir a doação entre os interessados.
+![Figura 46 - Alerta sobre a quantidade a ser doada](Imagens/Figura47N.bmp)
 
-![Figura 48 - Tela autorização de doação](Imagens/Figura48.bmp)
-
-**6.9** Se a quantidade destinada ao primeiro interessado for diferente da quantidade anunciada, o doador deverá justificar sua decisão no campo indicado pelo sistema: "Quantidade informada para o primeiro interessado difere da quantidade do anúncio. Informe o motivo do rateio abaixo".
+**6.8** Se a quantidade destinada ao primeiro interessado for diferente da quantidade anunciada, o doador deverá justificar sua decisão no campo indicado pelo sistema: "Quantidade informada para o primeiro interessado difere da quantidade do anúncio. Informe o motivo do rateio abaixo".
 
 ![Figura 49 - Justificar quantidade a ser doada](Imagens/Figura49.bmp)
 
-**6.10** Ao finalizar a autorização da doação, o sistema exibirá a mensagem "Finalizar Autorização realizada com sucesso".
+**6.9** Ao finalizar a autorização da doação, o sistema exibirá a mensagem "Finalizar Autorização realizada com sucesso".
 
 ![Figura 50 - Mensagem de autorização realizada com sucesso](Imagens/Figura50.bmp)
 
