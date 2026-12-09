@@ -9,9 +9,9 @@
  </button>
 </div>
 
-# 5 - Publicidade de uma doação
+# 4 - Publicidade de uma doação
 
-**5.1** Após a publicação pelo donatário ou pela Seges, o anúncio fica disponível para manifestação de interesse, conforme os prazos estabelecidos no Decreto nº 9.764, de 11 de abril de 2019, alterado pelo Decreto nº 10.667, de 5 de abril de 2021.
+**4.1** Após a publicação pelo donatário ou pela Seges, o anúncio fica disponível para manifestação de interesse, conforme os prazos estabelecidos no Decreto nº 9.764, de 11 de abril de 2019, alterado pelo Decreto nº 10.667, de 5 de abril de 2021.
 
 **Sobre os Prazos:**
 
@@ -22,17 +22,17 @@
 | Sim | Sim | 8 dias úteis |
 | Sim | Não | 8 dias úteis |
 
-**5.2** Clique no menu "Anúncios" para consultar os anúncios publicados. A visualização das fotos depende do perfil de acesso.
+**4.2** Clique no menu "Anúncios" para consultar os anúncios publicados. A visualização das fotos depende do perfil de acesso.
 
-**5.2.1** Usuários privados: após entrar no sistema, podem ver apenas as fotos de seus próprios anúncios.
+**4.2.1** Usuários privados: após entrar no sistema, podem ver apenas as fotos de seus próprios anúncios.
 
-![Figura 35 - Anúncios publicados pelo usuário privado](Imagens/Figura35.bmp)
+![Figura 35 - Anúncios publicados pelo usuário privado](Imagens/Figura34.bmp)
 
-**5.2.2** Usuários representantes de órgãos públicos: após entrar no sistema, podem ver as fotos de todos os anúncios.
+**4.2.2** Usuários representantes de órgãos públicos: após entrar no sistema, podem ver as fotos de todos os anúncios.
 
 ![Figura 36 - Tela dos anúncios publicados pelo usuário governo](Imagens/Figura36.bmp)
 
-**5.2.3** Acesso livre: qualquer pessoa pode consultar os anúncios sem precisar entrar no sistema, mas não poderá ver as fotos.
+**4.2.3** Acesso livre: qualquer pessoa pode consultar os anúncios sem precisar entrar no sistema, mas não poderá ver as fotos.
 
 ![Figura 37 - Tela dos anúncios publicados - visão dos usuários não logados](Imagens/Figura37.bmp)
 
