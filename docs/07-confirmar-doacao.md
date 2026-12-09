@@ -9,21 +9,21 @@
  </button>
 </div>
 
-# 8 - Confirmar Doação (Donatário)
+# 7 - Confirmar Doação (Donatário)
 
-**8.1** Após a autorização da doação pelo doador, o representante do órgão ou da entidade beneficiada deverá finalizar o processo no sistema por meio do menu "Confirmar Doação".
+**7.1** Após a autorização da doação pelo doador, o representante do órgão ou da entidade beneficiada deverá finalizar o processo no sistema por meio do menu "Confirmar Doação".
 
 ![Figura 51 - Menu “Confirmar Doação”](Imagens/Figura51N.bmp)
 
-**8.2** A doação passará a constar como "Doação Aprovada".
+**7.2** A doação passará a constar como "Doação Aprovada".
 
 ![Figura 52 - Itens com status “Doação Aprovada”](Imagens/Figura52.bmp)
 
-**8.3** O sistema apresentará um resumo das informações da doação para conferência.
+**7.3** O sistema apresentará um resumo das informações da doação para conferência.
 
 ![Figura 53 - Detalhamento da doação](Imagens/Figura53.bmp)
 
-**8.4** O interessado deve confirmar as seguintes informações:
+**7.4** O interessado deve confirmar as seguintes informações:
 
 * quantidade de itens da doação;
 * previsão de utilização do bem (imediatamente, a médio prazo ou a longo prazo);
@@ -31,7 +31,7 @@
 
 ![Figura 54 - Confirmação da doação](Imagens/Figura54.bmp)
 
-**8.5** Após a confirmação, o sistema concluirá o processo de doação e exibirá a mensagem "Confirmar Doação realizada com sucesso".
+**7.5** Após a confirmação, o sistema concluirá o processo de doação e exibirá a mensagem "Confirmar Doação realizada com sucesso".
 
 ![Figura 55 - mensagem de confirmação da doação](Imagens/Figura55.bmp)
 
