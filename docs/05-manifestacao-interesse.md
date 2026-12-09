@@ -9,24 +9,24 @@
  </button>
 </div>
 
-# 6 - Manifestação de Interesse em um Anúncio
+# 5 - Manifestação de Interesse em um Anúncio
 
-**6.1** Os usuários representantes de órgãos públicos podem manifestar interesse nas doações anunciadas, em nome das instituições que representam, mesmo que não sejam os donatários indicados pelo doador. Para isso, clique em "Anúncios" e localize o bem ou serviço desejado.
+**5.1** Os usuários representantes de órgãos públicos podem manifestar interesse nas doações anunciadas, em nome das instituições que representam, mesmo que não sejam os donatários indicados pelo doador. Para isso, clique em "Anúncios" e localize o bem ou serviço desejado.
 
 ![Figura 38 - Tela dos anúncios publicados](Imagens/Figura38.bmp)
 
-**6.2** Na página do anúncio, deve clicar na opção "Tenho Interesse" e informar a quantidade de itens desejados. Os dados de contato serão automaticamente preenchidos pelo sistema.
+**5.2** Na página do anúncio, deve clicar na opção "Tenho Interesse" e informar a quantidade de itens desejados. Os dados de contato serão automaticamente preenchidos pelo sistema.
 
 ![Figura 39 - Tela tenho interesse](Imagens/Figura39N.bmp)
 
-**6.3** O sistema emitirá uma mensagem para confirmar o interesse e, em seguida, a mensagem: "Inclusão realizada com sucesso".
+**5.3** O sistema emitirá uma mensagem para confirmar o interesse e, em seguida, a mensagem: "Inclusão realizada com sucesso".
 
 ![Figura 40 - Tela de confirmação de interesse](Imagens/Figura40.bmp)
 
 Observações importantes:
 
 * Mesmo que o anúncio indique um donatário específico, outros órgãos ou entidades podem manifestar interesse no bem ou serviço. O doador pode escolher quem receberá a doação ou dividir os itens entre os interessados. Se o donatário inicialmente indicado não receber a doação, o doador deverá justificar sua decisão.
-* O procedimento para manifestar interesse é o mesmo para todos os órgãos e entidades, conforme descrito nos itens 6.1 a 6.3.
+* O procedimento para manifestar interesse é o mesmo para todos os órgãos e entidades, conforme descrito nos itens 5.1 a 5.3.
 * Ao término do prazo do anúncio, o doador deverá autorizar a doação.
 
 <br>
