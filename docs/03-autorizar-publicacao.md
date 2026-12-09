@@ -11,7 +11,7 @@
 
 # 3 - Autorizar a Publicação (Donatário específico ou Seges)
 
-**3.1** Se houver um donatário específico, ou seja, se for apontado um órgão ou entidade específico para receber a doação, um representante deverá autorizar a publicação do anúncio. Caso contrário, a autorização deve ser feita pela Secretaria de Gestão e Inovação (Seges) do Ministério da Gestão e da Inovação em Serviços Públicos (MGI).
+**3.1** Se houver um donatário específico, um representante do órgão ou instituição informado deverá autorizar a publicação do anúncio. Caso contrário, a autorização deve ser feita pela Secretaria de Gestão e Inovação (Seges) do Ministério da Gestão e da Inovação em Serviços Públicos (MGI).
 
 **Opções do menu do autorizador:**
 
@@ -26,11 +26,11 @@
 
 ![Figura 20 - Menu Autorizar Publicação](Imagens/Figura20N.bmp)
 
-**3.2** Clique em "Autorizar Publicação" para consultar os anúncios que aguardam autorização.
+**3.2** Clique em "Autorizar Publicação" para consultar os anúncios que aguardam autorização. Você terá acesso a uma janela com o resumo de cada anúncio que aguarda autorização. 
 
 ![Figura 21 - Tela Autorizar Publicação](Imagens/Figura21.bmp)
 
-**3.3** Ao acessar o anúncio, você poderá consultar o resumo da doação e escolher uma das três opções: publicar, indeferir ou complementar o anúncio.
+**3.3** Ao clicar sobre o anúncio que deseja autorizar, você poderá consultar o resumo da doação e escolher uma das três opções: complementar, indeferir ou publicar o anúncio.
 
 ![Figura 22 - Tela com o resumo do anúncio](Imagens/Figura22N.bmp)
 
@@ -54,7 +54,7 @@
 
 ![Figura 27 - Tela de Solicitação de complemento do anúncio](Imagens/Figura27.bmp)
 
-**3.3.3.1** Nesse caso, o item ficará na situação "Aguardando Complementação".
+**3.3.3.1** Nesse caso, o item ficará na situação "Aguardando Complementação" na página "Autorizar Publicação" do donatário.
 
 ![Figura 28 - Tela item aguardando complementação](Imagens/Figura28N.bmp)
 
@@ -62,7 +62,7 @@
 
 ![Figura 29 - Tela de mensagem](Imagens/Figura29.bmp)
 
-**3.3.3.3** O doador deverá revisar todo o anúncio e fazer as alterações necessárias. Em seguida, deverá reenviá-lo para autorização do responsável pela publicação.
+**3.3.3.3** O doador deverá revisar todo o anúncio e fazer as alterações necessárias. Em seguida, deverá reenviá-lo para autorização do responsável pela publicação clicando em "Enviar complementação"
 
 ![Figura 30 - Tela de finalização da autorização de publicação](Imagens/Figura30.bmp)
 
