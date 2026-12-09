@@ -11,11 +11,11 @@
 
 # 4 - Publicidade de uma doação
 
-**4.1** Após a publicação pelo donatário ou pela Seges, o anúncio fica disponível para manifestação de interesse, conforme os prazos estabelecidos no Decreto nº 9.764, de 11 de abril de 2019, alterado pelo Decreto nº 10.667, de 5 de abril de 2021.
+**4.1** Depois de feita a publicação, o anúncio fica disponível para manifestação de interesse, conforme os prazos estabelecidos no Decreto nº 9.764, de 11 de abril de 2019, alterado pelo Decreto nº 10.667, de 5 de abril de 2021. Se houver donatário específico, a publicação só ficará disponível depois o donatário ou a Seges autorizarem a publicação.
 
 **Sobre os Prazos:**
 
-| Ônus ou Encargos | Donatários Específicos | Prazo Mínimo |
+| Tem ônus ou Encargos? | Tem donatário Específico? | Prazo Mínimo |
 | :--- | :--- | :--- |
 | Não | Sim | 2 dias úteis |
 | Não | Não | 8 dias úteis |
