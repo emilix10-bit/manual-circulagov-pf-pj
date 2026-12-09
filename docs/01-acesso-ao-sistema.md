@@ -9,32 +9,32 @@
  </button>
 </div>
 
-# 2 - Acesso ao sistema
+# 1 - Acesso ao sistema
 
-**2.1** Acesse circulagov.sistema.gov.br
+**1.1** Acesse o [CirculaGov](circulagov.sistema.gov.br) em: circulagov.sistema.gov.br
 
 ![Figura 1 - Tela inicial](Imagens/Figura01.bmp)
 
-**2.2** No menu, localizado no lado esquerdo da tela, você tem acesso aos espaços para acessar as doações disponíveis (sem precisar entrar na sua conta), fazer seu anúncio, perguntas frequentes, contactar a Central de Atendimento e saber mais sobre o sistema.
+**1.2** No menu, localizado no lado esquerdo da tela, você tem acesso aos espaços para ver as doações disponíveis (sem precisar entrar na sua conta), fazer seu anúncio, encontrar perguntas frequentes, contactar a Central de Atendimento e saber mais sobre o sistema.
 
 ![Figura 2 - Tela inicial - menu lateral](Imagens/Figura02.bmp)
 
-**2.2.1** No menu "Anúncios", qualquer pessoa pode consultar os anúncios sem precisar entrar no sistema. A visualização das fotos, porém, depende do perfil de acesso:
+**1.2.1** No menu "Anúncios", qualquer pessoa pode consultar os anúncios sem precisar entrar no sistema, mas a visualização das fotos, porém, depende do perfil de acesso:
 
 * Usuários de órgãos públicos: podem ver as fotos de todos os anúncios após entrar no sistema.
 * Usuários privados: mesmo após entrar no sistema, só podem ver as fotos de seus próprios anúncios.
 
 ![Figura 3 - Tela de anúncios](Imagens/Figura03.bmp)
 
-**2.2.2** Para iniciar o processo de doação pelo menu "Quero Doar", é necessário entrar no sistema.
+**1.2.2** Para iniciar o processo de doação pelo menu "Quero Doar", é necessário entrar no sistema.
 
 ![Figura 4 - Tela de login](Imagens/Figura04.bmp)
 
-**2.2.3** No menu "Perguntas", estão disponíveis as principais perguntas e respostas, divididas de acordo com o perfil do usuário (doador ou donatário).
+**1.2.3** No menu "Perguntas", estão disponíveis as principais perguntas e respostas, divididas de acordo com o perfil do usuário (doador ou donatário).
 
 ![Figura 5 - Tela de perguntas frequentes](Imagens/Figura05.bmp)
 
-**2.2.4** No menu "Fale conosco", você encontra os canais de atendimento do sistema CirculaGov.
+**1.2.4** No menu "Fale conosco", você encontra os canais de atendimento do sistema CirculaGov.
 
 ![Figura 6 - Tela Fale conosco](Imagens/Figura06.bmp)
 
