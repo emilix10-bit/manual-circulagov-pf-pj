@@ -11,7 +11,7 @@
 
 # 7 - Confirmar Doação (Donatário)
 
-**7.1** Após a autorização da doação pelo doador, o representante do órgão ou da entidade beneficiada deverá finalizar o processo no sistema por meio do menu "Confirmar Doação".
+**7.1** Após a autorização da doação pelo doador, o representante do órgão ou da entidade beneficiada deverá finalizar o processo no sistema escolhendo a opção "Confirmar Doação" no menu superior direito, que aparece ao clicar no ícone da foto de perfil.
 
 ![Figura 51 - Menu “Confirmar Doação”](Imagens/Figura51N.bmp)
 
